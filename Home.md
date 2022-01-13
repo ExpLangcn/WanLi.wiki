@@ -44,7 +44,7 @@ pocscan               Scan single or multiple WEB application vulnerabilities, y
 
 # WeChat
 
-![WechatIMG408](img/WechatIMG408.jpeg)
+![WechatIMG408](https://github.com/ExpLangcn/WanLi/raw/main/img/WechatIMG408.jpeg)
 
 # Info
 
