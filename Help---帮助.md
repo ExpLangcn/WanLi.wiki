@@ -4,7 +4,7 @@
 
 ### Windows
 
-[releases](https://github.com/ExpLangcn/WanLi/releases)去下载对应操作系统的文件到plus目录。
+**[releases](https://github.com/ExpLangcn/WanLi/releases)** 去下载对应操作系统的文件到plus目录。
 之后更改config目录下的config.py文件Path部分为绝对路径。
 
 **注意：路径最好不要带有中文**
