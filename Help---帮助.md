@@ -21,6 +21,8 @@
 
 ![image-20220113110849282](https://tva1.sinaimg.cn/large/008i3skNgy1gybvbjbr4ej30p2078jsu.jpg)
 
+**注意 windows路径的 \ 符号需要用 \\ 代替**
+
 ------
 
 ### Linux
