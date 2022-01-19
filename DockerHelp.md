@@ -17,3 +17,7 @@ python3 WanLi.py
 docker build -t wangli:v1 . && docker run -it -v <path>:/wangli/logs wangli:v1 /bin/bash
 ```
 ### 注意 <path> 需要更改为本地logs文件夹的绝对路径！
+
+## 视频教程
+
+[WanLi -Scan Docker版本搭建教程](https://www.bilibili.com/video/BV173411Y7sb)
