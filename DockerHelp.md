@@ -20,4 +20,4 @@ docker build -t wangli:v1 . && docker run -it -v <path>:/wangli/logs wangli:v1 /
 
 ## 视频教程
 
-[WanLi -Scan Docker版本搭建教程](https://www.bilibili.com/video/BV173411Y7sb)
+**[WanLi -Scan Docker版本搭建教程](https://www.bilibili.com/video/BV173411Y7sb)**
