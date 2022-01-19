@@ -4,7 +4,7 @@
 git clone https://github.com/ExpLangcn/WanLi.git && cd WanLi
 docker build -t wangli:v1 . && docker run -it -v <path>:/wangli/logs wangli:v1 /bin/bash
 ```
-注意 **<path>** 需要更改为本地logs文件夹的绝对路径！
+### 注意 <path> 需要更改为本地logs文件夹的绝对路径！
 ```
 python3 WanLi.py
 ```
@@ -16,4 +16,4 @@ python3 WanLi.py
 ```
 docker build -t wangli:v1 . && docker run -it -v <path>:/wangli/logs wangli:v1 /bin/bash
 ```
-注意 **<path>** 需要更改为本地logs文件夹的绝对路径！
+### 注意 <path> 需要更改为本地logs文件夹的绝对路径！
