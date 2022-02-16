@@ -1,65 +1,83 @@
-# WanLi
+#WanLi
 
-**[中文版](README_CN.md)** ｜[LICENSE](LICENSE) ｜ **[WanLi-ExpLang](https://twitter.com/ExpLang_Cn)** ｜ **[Help](https://github.com/ExpLangcn/WanLi/wiki/Help---%E5%B8%AE%E5%8A%A9)**
+**[中文文档](README_CN.md)** ｜[LICENSE](LICENSE) ｜ **[WanLi-ExpLang](https://twitter.com/ExpLang_Cn)** ｜ **[Help](https://github.com/ExpLangcn/WanLi/wiki/Help)**
+----
 
-Use Dirsearch, Subfinder, Ksubdomain, Httpx, nuclei tools to quickly check target assets and perform sensitive files, sensitive paths, and vulnerability verification detection on target assets.
+It is convenient for red team personnel to conduct security detection on the target site and quickly obtain assets.
 
-* Directory scanning with Dirsearch
-* Use Subfinder for subdomain detection
-* Use Ksubdomain for domain name verification
+* Asset search detection using FOFA
+* Asset search detection using 360 Quake
+* Use Ksubdomain for domain fuzzing
 * Use Httpx for domain name information detection
-* Use nuclei for exploit and detection
+* Exploitation and detection using Nuclei
 
-# Performance
+# demo
 
 [![asciicast](https://asciinema.org/a/461330.svg)](https://asciinema.org/a/461330)
 
-# Performance
-```
+# use
+````
 git clone https://github.com/ExpLangcn/WanLi.git
 cd WanLi & pip3 install -r requirements.txt
-vim config/config.py
-```
+vim config/config.yaml
+````
+**[Help](https://github.com/ExpLangcn/WanLi/wiki/Help---%E5%B8%AE%E5%8A%A9)**
+````
+python3 WanLi.py -h
+````
 
-> Modify the corresponding path under Path, except the python path, you need to add "./"
+# help
 
-![](img/16419804357030.jpg)
-```
-python3 WanLi.py
-```
-# Help
-```
-clear                 clear the screen
-ddir                  scans sensitive files and sensitive addresses of related domain names and subdomains of a single main domain name, ddir default.com
-dirscan               scans sensitive files and sensitive addresses of a single web application, dirscan https://www.default.com/
-domain                Scan related domain names and subdomains of a single main domain name, domain default.com
-exit                  to exit the tool
-help                  List available commands or provide detailed help for a specific command
-pocscan               scans single or multiple WEB application vulnerabilities, you can specify vulnerabilities or batch vulnerabilities, please use "*.yaml" for batch vulnerabilities
-portscan              detects open ports for a single domain name or IP, portscan default.com
-```
+````
+optional arguments:
+  -h, --help        show this help message and exit
+  -fofa FOFA        使用 FOFA 进行关键字搜索 / Keyword search using FOFA.
+  -fdomain FDOMAIN  使用 FOFA 进行子域检测 / Subdomain Detection Using FOFA.
+  -fl FL            修改 FOFA 的 Limits 配置 / Modify the Limits configuration of FOFA.
+  -quake QUAKE      使用 Quake 进行关键字搜索 / Keyword search using Quake.
+  -qdomain QDOMAIN  使用 Quake 进行子域检测 / Subdomain Detection Using Quake.
+  -ql QL            修改 Quake 的 Limits 配置 / Modify the Limits configuration of Quake.
+  -domain DOMAIN    使用 FOFA、Quake、ksubdomain 进行全面的子域检测 / Comprehensive subdomain detection using FOFA, Quake, ksubdomain.
+  -pocscan POCSCAN  使用Nuclei对目标进行全部漏洞扫描漏洞检测 / Vulnerability Scanning All Vulnerability Detection on Targets Using Nuclei.
+  -lscan LSCAN      使用Nuclei对文件内的目标进行全部漏洞扫描漏洞检测 / Vulnerability Scanning All Vulnerability Detection for Targets in Files Using Nuclei.
+````
+
+# update log
+
+````
+2022.2.16:
+    - Refactor to rewrite WanLiScan
+    - Fixed FOFA asset search issue
+    - Added FOFA domain name detection
+    - Added 360 Quake asset search
+    - Added 360 Quake domain name detection
+    -Added comprehensive domain name fuzz detection
+    - Added vulnerability library single target vulnerability scanning function
+    - Added vulnerability library batch target vulnerability scanning function
+2022.2.8:
+    - Update Docker version
+
+2022.2.x:
+    - I forgot the time...
+````
 
 # BiLiBiLi
 
-**[RedCodeTm](https://www.bilibili.com/)**
+**[RedCodeTm](https://space.bilibili.com/392628031)**
 
 **[Use demo video](https://www.bilibili.com/video/BV1hL411c7XB/)**
 
-# Twitter
+#twitter
 
 [@ExpLang_Cn](https://twitter.com/ExpLang_Cn)
 
-# WeChat
+### We chat number
 
-![WechatIMG408](https://github.com/ExpLangcn/WanLi/raw/main/img/WechatIMG408.jpeg)
+![WechatIMG408](img/WechatIMG408.jpeg)
 
 # Info
 
-* **[ksubdomain](https://github.com/knownsec/ksubdomain)**
-
-* **[dirsearch](https://github.com/maurosoria/dirsearch)**
-
-* **[subfinder](https://github.com/projectdiscovery/subfinder)**
+* **[ksubdomain](https://github.com/boy-hack/ksubdomain)**
 
 * **[httpx](https://github.com/projectdiscovery/httpx)**
 
